@@ -45,18 +45,18 @@ Bringing a cross-platform edge to every project with substantial Oracle tuning e
 
 ##### Latest
 
-- [Setting up an Azure SQL DB container in QNAP Container Station](https://vladdba.com/2026/08/02/azure-sql-db-container-qnap-container-station/)
-- [Setting up an Azure SQL DB container in Podman](https://vladdba.com/2026/08/02/azure-sql-db-container-podman/)
-- [Exfiltrate data from SQL Server 2025 with sp_invoke_external_rest_endpoint](https://vladdba.com/2026/07/22/exfiltrate-data-sql-server-2025-sp_invoke_external_rest_endpoint/)
-- [Querying Shodan with SQL Server's sp_invoke_external_rest_endpoint](https://vladdba.com/2026/07/19/shodan-sql-server-sp_invoke_external_rest_endpoint/)
-- [Internet-exposed SQL Server instances and where to find them](https://vladdba.com/2026/07/19/internet-exposed-sql-server-instances/)
+- [Incomplete privilege escalation protection for ALTER ANY LOGIN in SQL Server (CVE-2026-66823)](https://vladdba.com/2026/12/11/privilege-escalation-alter-any-login-in-sql-server-cve-2026-66823)
+- [T-SQL Tuesday #204 - Yes, maybe, I don't know](https://vladdba.com/2026/11/10/t-sql-tuesday-204-yes-maybe-i-dont-know)
+- [Want to update SSMS? Back up your saved connections first](https://vladdba.com/2026/10/14/update-ssms-backup-saved-connections)
+- [T-SQL Tuesday #202 - Two weeks of ransomware and my most memorable outage](https://vladdba.com/2026/09/08/t-sql-tuesday-202-sql-server-ransomware-recovery)
+- [Disaster Recovery Testing: what some cyber-resilience plans miss](https://vladdba.com/2026/08/17/disaster-recovery-testing-what-some-cyber-resilience-plans-miss)
 
 ##### Most viewed
 
-- [Script to delete extra tempdb data files](https://vladdba.com/2024/03/11/script-to-delete-extra-tempdb-data-files/)
-- [Setting up a Windows Server 2019 VM in VirtualBox](https://vladdba.com/2022/11/10/setting-up-a-windows-server-2019-vm-in-virtualbox/)
-- [My SQL Server Management Studio 22 configuration](https://vladdba.com/2025/11/16/my-sql-server-management-studio-22-configuration/)
-- [Setting up a Windows Server 2022 VM in VirtualBox](https://vladdba.com/2022/12/29/setting-up-a-windows-server-2022-vm-in-virtualbox/)
-- [Fix "certificate chain was issued by an authority that is not trusted" in dbatools](https://vladdba.com/2023/07/29/fix-certificate-authority-that-is-not-trusted-when-using-dbatools/)
+- [Script to delete extra tempdb data files](https://vladdba.com/2024/03/11/script-to-delete-extra-tempdb-data-files)
+- [My SQL Server Management Studio 22 configuration](https://vladdba.com/2025/11/16/my-sql-server-management-studio-22-configuration)
+- [Setting up a Windows Server 2019 VM in VirtualBox](https://vladdba.com/2022/11/10/setting-up-a-windows-server-2019-vm-in-virtualbox)
+- [Setting up a Windows Server 2022 VM in VirtualBox](https://vladdba.com/2022/12/29/setting-up-a-windows-server-2022-vm-in-virtualbox)
+- [Fix "certificate chain was issued by an authority that is not trusted" in dbatools](https://vladdba.com/2023/07/29/fix-certificate-authority-that-is-not-trusted-when-using-dbatools)
 
 ---
