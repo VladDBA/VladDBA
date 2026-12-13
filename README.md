@@ -1,6 +1,6 @@
 ### Hi there, I'm Vlad Drumea
 
-Senior SQL Server DBA with 14+ years in large, mission-critical environments.
+Senior SQL Server DBA and developer with 14+ years in large, mission-critical environments.
 Bringing a cross-platform edge to every project with substantial Oracle tuning experience.
 
 - [Microsoft Data Platform MVP](https://mvp.microsoft.com/en-US/mvp/profile/f5d8c7dd-1c75-43a3-ab5b-ad448077b98d)
