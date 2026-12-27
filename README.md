@@ -45,11 +45,11 @@ Bringing a cross-platform edge to every project with substantial Oracle tuning e
 
 ##### Latest
 
-- [Incomplete privilege escalation protection for ALTER ANY LOGIN in SQL Server (CVE-2026-66823)](https://vladdba.com/2026/12/11/privilege-escalation-alter-any-login-in-sql-server-cve-2026-66823)
-- [T-SQL Tuesday #204 - Yes, maybe, I don't know](https://vladdba.com/2026/11/10/t-sql-tuesday-204-yes-maybe-i-dont-know)
-- [Want to update SSMS? Back up your saved connections first](https://vladdba.com/2026/10/14/update-ssms-backup-saved-connections)
-- [T-SQL Tuesday #202 - Two weeks of ransomware and my most memorable outage](https://vladdba.com/2026/09/08/t-sql-tuesday-202-sql-server-ransomware-recovery)
-- [Disaster Recovery Testing: what some cyber-resilience plans miss](https://vladdba.com/2026/08/17/disaster-recovery-testing-what-some-cyber-resilience-plans-miss)
+- [Most popular blog posts in 2026](https://vladdba.com/2026/12/26/most-popular-blog-posts-in-2026/)
+- [PSBlitz v6.3.0: Updated Resources, Stronger Security Checks, GUI Improvements](https://vladdba.com/2026/12/16/psblitz-v6-3-0-updated-resources-stronger-security-checks-gui-improvements/)
+- [Incomplete privilege escalation protection for ALTER ANY LOGIN in SQL Server (CVE-2026-66823)](https://vladdba.com/2026/12/11/privilege-escalation-alter-any-login-in-sql-server-cve-2026-66823/)
+- [T-SQL Tuesday #204 - Yes, maybe, I don't know](https://vladdba.com/2026/11/10/t-sql-tuesday-204-yes-maybe-i-dont-know/)
+- [Want to update SSMS? Back up your saved connections first](https://vladdba.com/2026/10/14/update-ssms-backup-saved-connections/)
 
 ##### Most viewed
 
