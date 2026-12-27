@@ -51,12 +51,12 @@ Bringing a cross-platform edge to every project with substantial Oracle tuning e
 - [T-SQL Tuesday #204 - Yes, maybe, I don't know](https://vladdba.com/2026/11/10/t-sql-tuesday-204-yes-maybe-i-dont-know/)
 - [Want to update SSMS? Back up your saved connections first](https://vladdba.com/2026/10/14/update-ssms-backup-saved-connections/)
 
-##### Most viewed
+##### Most viewed in 2026
 
-- [Script to delete extra tempdb data files](https://vladdba.com/2024/03/11/script-to-delete-extra-tempdb-data-files)
-- [My SQL Server Management Studio 22 configuration](https://vladdba.com/2025/11/16/my-sql-server-management-studio-22-configuration)
-- [Setting up a Windows Server 2019 VM in VirtualBox](https://vladdba.com/2022/11/10/setting-up-a-windows-server-2019-vm-in-virtualbox)
-- [Setting up a Windows Server 2022 VM in VirtualBox](https://vladdba.com/2022/12/29/setting-up-a-windows-server-2022-vm-in-virtualbox)
-- [Fix "certificate chain was issued by an authority that is not trusted" in dbatools](https://vladdba.com/2023/07/29/fix-certificate-authority-that-is-not-trusted-when-using-dbatools)
+- [Set up an Ubuntu 24.04 LTS VM in VirtualBox using PowerShell](https://vladdba.com/2026/02/01/ubuntu-24-lts-vm-virtualbox-powershell)
+- [Getting started with SQL Server 2025 on Ubuntu 24.04](https://vladdba.com/2026/02/02/sql-server-2025-ubuntu-24-04)
+- [Change the edition of a SQL Server on Linux instance](https://vladdba.com/2026/02/03/change-edition-sql-server-linux)
+- [T-SQL Tuesday #194 - learning from mistakes](https://vladdba.com/2026/01/20/t-sql-tuesday-194-learning-from-mistakes)
+- [Cracking SQL Server 2025 login passwords offline with hashcat](https://vladdba.com/2026/04/16/cracking-sql-server-2025-login-passwords-offline-with-hashcat)
 
 ---
