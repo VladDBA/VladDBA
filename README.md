@@ -1,11 +1,11 @@
 ### Hi there, I'm Vlad Drumea
 
-Senior SQL Server DBA and developer with 14+ years in large, mission-critical environments.
-Bringing a cross-platform edge to every project with substantial Oracle tuning experience.
+Senior SQL Server DBA and developer with 14+ years in large, mission-critical environments, plus substantial Oracle tuning experience.
 
 - [Microsoft Data Platform MVP](https://mvp.microsoft.com/en-US/mvp/profile/f5d8c7dd-1c75-43a3-ab5b-ad448077b98d)
 - [Data Platform MCSE](https://www.credly.com/badges/ba2296f1-74b3-4fb6-9415-a3e866f08832/public_url)
-- [OSCP](https://www.credential.net/7170fee5-2260-4205-a6e8-1b7cd4d75b14#gs.4ws10p) | [PNPT](https://www.credential.net/4ee01ae1-ee5d-4a17-85e6-4251e3923454#gs.4ws11s) | Combining deep database expertise with an attacker's perspective on security
+- [OSCP](https://www.credential.net/7170fee5-2260-4205-a6e8-1b7cd4d75b14) | [PNPT](https://www.credential.net/4ee01ae1-ee5d-4a17-85e6-4251e3923454) | Combining deep database expertise with an attacker's perspective on security
+- Found and reported [CVE-2026-66823](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-66823), a privilege escalation vulnerability in SQL Server ([write-up](https://vladdba.com/2026/12/11/privilege-escalation-alter-any-login-in-sql-server-cve-2026-66823/))
 - Author of [PSBlitz](https://github.com/VladDBA/PSBlitz), an open-source SQL Server diagnostic tool
 - I write about SQL Server, InfoSec, and PowerShell at [vladdba.com](https://vladdba.com/)
 
@@ -14,11 +14,8 @@ Bringing a cross-platform edge to every project with substantial Oracle tuning e
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=flat-square&logo=hackthebox&logoColor=green)
-
-#### GitHub Stats
-
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=VladDBA&theme=midnight-purple" alt="GitHub Streak" /></a>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=flat-square)
 
 ---
 
@@ -26,6 +23,9 @@ Bringing a cross-platform edge to every project with substantial Oracle tuning e
 
 - [PSBlitz](https://github.com/VladDBA/PSBlitz) - A PowerShell-based tool that outputs SQL Server health, security, and performance diagnostics data to either Excel or HTML, and saves execution plans and deadlock graphs as .sqlplan and .xdl files
 - [SQL-Server-Scripts](https://github.com/VladDBA/SQL-Server-Scripts) - Various T-SQL/PowerShell SQL Server-related scripts
+- [sp_SQLPasswordAudit](https://github.com/VladDBA/sp_SQLPasswordAudit) - Stored procedure that finds SQL logins with weak passwords
+- [SSMS-Tools](https://github.com/VladDBA/SSMS-Tools) - PowerShell utilities for SSMS 21 and 22 saved connections and configuration
+- [Asus-Router-Config-Decoder](https://github.com/VladDBA/Asus-Router-Config-Decoder) - Decodes Asus router config backups
 
 #### Community
 
@@ -41,22 +41,12 @@ Bringing a cross-platform edge to every project with substantial Oracle tuning e
 
 ---
 
-#### From the Blog
+#### Latest from the Blog
 
-##### Latest
-
+<!-- BLOG-POST-LIST:START -->
 - [Most popular blog posts in 2026](https://vladdba.com/2026/12/26/most-popular-blog-posts-in-2026/)
 - [PSBlitz v6.3.0: Updated Resources, Stronger Security Checks, GUI Improvements](https://vladdba.com/2026/12/16/psblitz-v6-3-0-updated-resources-stronger-security-checks-gui-improvements/)
 - [Incomplete privilege escalation protection for ALTER ANY LOGIN in SQL Server (CVE-2026-66823)](https://vladdba.com/2026/12/11/privilege-escalation-alter-any-login-in-sql-server-cve-2026-66823/)
 - [T-SQL Tuesday #204 - Yes, maybe, I don't know](https://vladdba.com/2026/11/10/t-sql-tuesday-204-yes-maybe-i-dont-know/)
 - [Want to update SSMS? Back up your saved connections first](https://vladdba.com/2026/10/14/update-ssms-backup-saved-connections/)
-
-##### Most viewed in 2026
-
-- [Set up an Ubuntu 24.04 LTS VM in VirtualBox using PowerShell](https://vladdba.com/2026/02/01/ubuntu-24-lts-vm-virtualbox-powershell)
-- [Getting started with SQL Server 2025 on Ubuntu 24.04](https://vladdba.com/2026/02/02/sql-server-2025-ubuntu-24-04)
-- [Change the edition of a SQL Server on Linux instance](https://vladdba.com/2026/02/03/change-edition-sql-server-linux)
-- [T-SQL Tuesday #194 - learning from mistakes](https://vladdba.com/2026/01/20/t-sql-tuesday-194-learning-from-mistakes)
-- [Cracking SQL Server 2025 login passwords offline with hashcat](https://vladdba.com/2026/04/16/cracking-sql-server-2025-login-passwords-offline-with-hashcat)
-
----
+<!-- BLOG-POST-LIST:END -->
