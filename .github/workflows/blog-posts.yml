@@ -15,3 +15,14 @@ jobs:
         with:
           feed_list: "https://vladdba.com/feed/"
           max_post_count: 5
+      # Must run after the step above, since it reads the refreshed "Latest" list
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://vladdba.com/feed/?orderby=modified"
+          comment_tag_name: UPDATED-POST-LIST
+          disable_sort: true
+          max_post_count: 3
+          # Skip posts already listed under "Latest"
+          item_exec: |
+            const latest = process.getBuiltinModule('fs').readFileSync('README.md', 'utf8').split('BLOG-POST-LIST:START -->')[1].split('<!-- BLOG-POST-LIST:END')[0];
+            if (latest.includes(post.url)) post = null

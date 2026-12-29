@@ -50,3 +50,11 @@ Senior SQL Server DBA and developer with 14+ years in large, mission-critical en
 - [T-SQL Tuesday #204 – Yes, maybe, I don’t know](https://vladdba.com/2026/11/10/t-sql-tuesday-204-yes-maybe-i-dont-know/)
 - [Want to update SSMS? Back up your saved connections first](https://vladdba.com/2026/10/14/update-ssms-backup-saved-connections/)
 <!-- BLOG-POST-LIST:END -->
+
+#### Recently Updated
+
+<!-- UPDATED-POST-LIST:START -->
+- [Script to decode Asus router configuration backup file](https://vladdba.com/2024/05/19/powershell-decode-asus-router-configuration-backup-file/)
+- [Automate SQL Server installation using PowerShell](https://vladdba.com/2024/06/18/automate-sql-server-installation-powershell/)
+- [Most popular blog posts in 2025](https://vladdba.com/2025/12/27/most-popular-blog-posts-in-2025/)
+<!-- UPDATED-POST-LIST:END -->
