@@ -25,7 +25,7 @@ Senior SQL Server DBA and developer with 14+ years in large, mission-critical en
 - [SQL-Server-Scripts](https://github.com/VladDBA/SQL-Server-Scripts) - Various T-SQL/PowerShell SQL Server-related scripts
 - [sp_SQLPasswordAudit](https://github.com/VladDBA/sp_SQLPasswordAudit) - Stored procedure that finds SQL logins with weak passwords
 - [SSMS-Tools](https://github.com/VladDBA/SSMS-Tools) - PowerShell utilities for SSMS 21 and 22 saved connections and configuration
-- [Asus-Router-Config-Decoder](https://github.com/VladDBA/Asus-Router-Config-Decoder) - Decodes Asus router config backups
+- [Asus-Router-Config-Decoder](https://github.com/VladDBA/Asus-Router-Config-Decoder) - Decodes Asus router config backups and re-encodes them after editing
 
 #### Community
 
